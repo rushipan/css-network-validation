@@ -1,0 +1,24 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.RData
+
+# Raw/local data
+data/raw/
+*.xlsx
+
+# Credentials / secrets
+*.json
+*.pem
+*.key
+.env
+
+# Large outputs
+css_outputs/cleaned_data/
+css_outputs/figure_data/
+css_outputs/figures_png/
+css_outputs/figures_pdf/
+css_outputs/logs/
+
+# Keep selected summary outputs only
